@@ -1,0 +1,7 @@
+﻿PatientID,PatientLabel,AgeGroup,City
+PT01,Patient 01,Adult,Karachi
+PT02,Patient 02,Child,Lahore
+PT03,Patient 03,Adult,Hyderabad
+PT04,Patient 04,Senior,Karachi
+PT05,Patient 05,Adult,Islamabad
+PT06,Patient 06,Senior,Lahore

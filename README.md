@@ -6,9 +6,6 @@
 Analysis of a simulated clinical dataset to explore patient trends and outcomes.
 
 ## Tools
-Power BI
-
-## Tools
 Power BI, CSV data files
 
 ## Dataset
